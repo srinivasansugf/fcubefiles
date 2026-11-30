@@ -1,0 +1,45 @@
+-- Flintcube Code Generator | CRUD | PropPolicyAllocation
+-- oracle DDL for table rt_prop_policy_rollup
+
+CREATE SEQUENCE sq_rt_prop_policy_rollup START WITH 1 INCREMENT BY 1 NOCACHE;
+
+CREATE TABLE rt_prop_policy_rollup (
+    rppr_glkey NUMBER(16) NOT NULL,
+    rppr_key NUMBER(16) NOT NULL,
+    rppr_tekey NUMBER(16) NOT NULL,
+    rppr_pml_si_cc NUMBER,
+    rppr_premium_cc NUMBER,
+    rppr_fac_si NUMBER,
+    rppr_fac_si_cc NUMBER,
+    rppr_fac_premium_cc NUMBER,
+    rppr_retention_si NUMBER,
+    rppr_retention_premium NUMBER,
+    rppr_ri_si NUMBER,
+    rppr_ri_premium NUMBER,
+    rppr_retention_si_cc NUMBER,
+    rppr_retention_premium_cc NUMBER,
+    rppr_ri_si_cc NUMBER,
+    rppr_ri_premium_cc NUMBER,
+    rppr_rollup_key VARCHAR2(64),
+    rppr_allocation_key NUMBER(32),
+    rppr_contract_key NUMBER(32),
+    rppr_currency_key NUMBER(32),
+    rppr_si NUMBER,
+    rppr_pml_si NUMBER,
+    rppr_premium NUMBER,
+    rppr_si_cc NUMBER,
+    rppr_fac_premium NUMBER,
+    rppr_created_datetime TIMESTAMP,
+    rppr_created_user NUMBER(16),
+    rppr_record_hash VARCHAR2(1024),
+    rppr_record_status VARCHAR2(2),
+    rppr_record_type VARCHAR2(2),
+    rppr_updated_datetime TIMESTAMP,
+    rppr_updated_user NUMBER(16),
+    rppr_verApprovedDateTime TIMESTAMP,
+    rppr_verEffectiveFrom TIMESTAMP,
+    rppr_verEffectiveTo TIMESTAMP,
+    rppr_version NUMBER(8),
+    CONSTRAINT pk_rt_prop_policy_rollup PRIMARY KEY (rppr_key),
+    CONSTRAINT uq_rt_prop_policy_rollup_rppr_rollup_key UNIQUE (rppr_rollup_key)
+);

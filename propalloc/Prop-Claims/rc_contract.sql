@@ -1,0 +1,47 @@
+-- Flintcube Code Generator | CRUD | Contract
+-- oracle DDL for table rc_contract
+
+CREATE SEQUENCE sq_rc_contract START WITH 1 INCREMENT BY 1 NOCACHE;
+
+CREATE TABLE rc_contract (
+    rctt_glkey NUMBER(16) NOT NULL,
+    rctt_key NUMBER(16) NOT NULL,
+    rctt_tekey NUMBER(16) NOT NULL,
+    rctt_contract_key VARCHAR2(32),
+    rctt_name VARCHAR2(32),
+    rctt_display_name VARCHAR2(32),
+    rctt_from_date TIMESTAMP,
+    rctt_year VARCHAR2(32),
+    rctt_type VARCHAR2(32),
+    rctt_allocation_type VARCHAR2(32),
+    rctt_limit_scope VARCHAR2(32),
+    rctt_expense_allocation_type VARCHAR2(32),
+    rctt_broker_key VARCHAR2(32),
+    rctt_commission_rate NUMBER,
+    rctt_commission_rateper NUMBER,
+    rctt_currency_key NUMBER(32),
+    rctt_exchange_rate_type VARCHAR2(32),
+    rctt_exchange_rate NUMBER,
+    rctt_round_off_type NUMBER,
+    rctt_round_off_multiplier NUMBER(32),
+    rctt_md_premium NUMBER,
+    rctt_agreement_signed_date TIMESTAMP,
+    rctt_ppw_days NUMBER(8),
+    rctt_premium_adjustment NUMBER,
+    rctt_premium_adjustment_unit NUMBER,
+    rctt_gnpi VARCHAR2(32),
+    rctt_gnpi_cc NUMBER,
+    rctt_todate TIMESTAMP,
+    rctt_created_datetime TIMESTAMP,
+    rctt_created_user NUMBER(16),
+    rctt_record_hash VARCHAR2(1024),
+    rctt_record_status VARCHAR2(2),
+    rctt_updated_datetime TIMESTAMP,
+    rctt_updated_user NUMBER(16),
+    rctt_verApprovedDateTime TIMESTAMP,
+    rctt_verEffectiveFrom TIMESTAMP,
+    rctt_verEffectiveTo TIMESTAMP,
+    rctt_version NUMBER(8),
+    CONSTRAINT pk_rc_contract PRIMARY KEY (rctt_key),
+    CONSTRAINT uq_rc_contract_rctt_contract_key UNIQUE (rctt_contract_key)
+);

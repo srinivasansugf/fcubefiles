@@ -1,0 +1,47 @@
+-- Flintcube Code Generator | CRUD | PropPolicyAllocation
+-- oracle DDL for table rt_prop_policy_layer
+
+CREATE SEQUENCE sq_rt_prop_policy_layer START WITH 1 INCREMENT BY 1 NOCACHE;
+
+CREATE TABLE rt_prop_policy_layer (
+    rppg_glkey NUMBER(16) NOT NULL,
+    rppg_key NUMBER(16) NOT NULL,
+    rppg_tekey NUMBER(16) NOT NULL,
+    rppg_allocated_premium NUMBER,
+    rppg_allocated_premium_cc NUMBER,
+    rppg_allocted_si NUMBER,
+    rppg_allocated_si_cc NUMBER,
+    rppg_rollup_key NUMBER(32),
+    rppg_retention_percentage NUMBER,
+    rppg_retention_premium NUMBER,
+    rppg_retention_premium_cc NUMBER,
+    rppg_retention_si NUMBER,
+    rppg_retention_si_cc NUMBER,
+    rppg_reversal VARCHAR2(2),
+    rppg_ri_commission NUMBER,
+    rppg_ri_commission_cc NUMBER,
+    rppg_ri_perc NUMBER,
+    rppg_ri_premium NUMBER,
+    rppg_ri_premium_cc NUMBER,
+    rppg_ri_si NUMBER,
+    rppg_ri_si_cc NUMBER,
+    rppg_rwr_premium NUMBER,
+    rppg_rwr_premium_cc NUMBER,
+    rppg_tor_data_01 VARCHAR2(256),
+    rppg_tor_data_02 VARCHAR2(256),
+    rppg_currency_key NUMBER(32),
+    rppg_contract_key NUMBER(32),
+    rppg_layer_key NUMBER(32),
+    rppg_created_datetime TIMESTAMP,
+    rppg_created_user NUMBER(16),
+    rppg_record_hash VARCHAR2(1024),
+    rppg_record_status VARCHAR2(2),
+    rppg_record_type VARCHAR2(2),
+    rppg_updated_datetime TIMESTAMP,
+    rppg_updated_user NUMBER(16),
+    rppg_verApprovedDateTime TIMESTAMP,
+    rppg_verEffectiveFrom TIMESTAMP,
+    rppg_verEffectiveTo TIMESTAMP,
+    rppg_version NUMBER(8),
+    CONSTRAINT pk_rt_prop_policy_layer PRIMARY KEY (rppg_key)
+);
