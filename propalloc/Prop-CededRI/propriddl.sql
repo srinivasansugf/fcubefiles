@@ -28,6 +28,8 @@ DIFFPREM                                ,--26
 UWBROKER_COMMPERC                       ,--27
 UWBROKER_COMMAMT                        ,--28
 ----------------------------------
+VW_NM_UW_RI_PREM
+----------------
 RPMP_RISK_SI_LC                         ,--29
 RPMP_RISK_PREM_LC                       ,--30
 RPMP_RETN_SI_LC                         ,--31
@@ -46,4 +48,26 @@ RPMP_SUR1_COMM_AMT                      ,--43
 RPMP_FAC_SI_LC                          ,--44
 RPMP_FAC_PERC                           ,--45
 RPMP_FAC_OVR_PREM_LC                    ,--46
-----------------------------------------
+----------------------------------
+VW_MOT_UW_RI_PREM
+----------------
+UWSIAMT                                 ,--29
+UWPREMIUM                               ,--30
+RETENTIONSI                             ,--31
+RETENTIONSHAREPERC                      ,--32
+RETENTIONPREM                           ,--33
+QSSI                                    ,--34
+QSSHAREPERC                             ,--35
+QSPREM                                  ,--36
+QSCOMM_PERC                             ,--37
+QSCOMM_AMT                              ,--38
+NULL                                    ,--39
+NULL                                    ,--40
+NULL                                    ,--41
+NULL                                    ,--42
+NULL                                    ,--43
+FACSI                                   ,--44
+FACSHAREPERC                            ,--45
+FACOVRPREM                              ,--46
+
+
